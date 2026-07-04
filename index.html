@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUSHI Craft | Stickers, Tarjetas y Arte Personalizado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Quicksand', sans-serif; background-color: #FFF9FA; color: #4A4A4A; }
+        h1, h2, h3, .logo-text { font-family: 'Baloo 2', cursive; }
+        .pink-gradient-text {
+            background: linear-gradient(to right, #FF8FB1, #FFC4D6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-pink {
+            background: linear-gradient(to right, #FF8FB1, #FFA8C5);
+            color: white;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 143, 177, 0.3);
+        }
+        .btn-pink:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 143, 177, 0.4);
+        }
+        .card-shadow {
+            transition: all 0.3s ease;
+            border-radius: 1.5rem;
+        }
+        .card-shadow:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 143, 177, 0.2);
+        }
+        /* Hide one language by default */
+        .lang-en { display: none; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm px-6 md:px-12 py-4 flex justify-between items-center">
+        <a href="#" class="text-3xl font-extrabold pink-gradient-text logo-text">MUSHI</a>
+        <div class="hidden md:flex space-x-8 font-medium text-gray-600">
+            <a href="#gallery" class="hover:text-pink-400 transition">
+                <span class="lang-es">Galería</span><span class="lang-en">Gallery</span>
+            </a>
+            <a href="#custom" class="hover:text-pink-400 transition">
+                <span class="lang-es">Pedidos</span><span class="lang-en">Custom Orders</span>
+            </a>
+            <a href="#contact" class="hover:text-pink-400 transition">
+                <span class="lang-es">Contacto</span><span class="lang-en">Contact</span>
+            </a>
+        </div>
+        
+        <div class="flex items-center space-x-4">
+            <!-- Language Toggle Button -->
+            <button id="lang-toggle" onclick="toggleLanguage()" class="text-gray-500 font-bold text-sm border border-gray-300 rounded-full px-3 py-1 hover:bg-gray-100 transition">
+                <span id="lang-text">English</span>
+            </button>
+            <a href="#contact" class="btn-pink px-6 py-2 rounded-full text-sm font-semibold">
+                <span class="lang-es">Ordenar</span><span class="lang-en">Order Now</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden py-20 md:py-32 px-6 text-center">
+        <div class="absolute top-0 left-0 w-72 h-72 bg-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse"></div>
+        <div class="absolute bottom-0 right-0 w-72 h-72 bg-rose-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse"></div>
+        
+        <div class="relative z-10 max-w-3xl mx-auto">
+            <span class="inline-block bg-pink-100 text-pink-500 px-4 py-1 rounded-full text-sm font-semibold mb-6">
+                <span class="lang-es">✨ Hecho a mano con amor</span><span class="lang-en">✨ Handmade with love</span>
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 text-gray-800">
+                <span class="lang-es">Stickers, Tarjetas y <br><span class="pink-gradient-text">Arte Personalizado</span></span>
+                <span class="lang-en">Custom Stickers, Cards & <br><span class="pink-gradient-text">Personalized Art</span></span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-500 mb-10 leading-relaxed">
+                <span class="lang-es">Desde láminas de stickers temáticos y etiquetas con nombre, hasta tarjetas de felicitación y artículos personalizados. ¡Demos vida a tus ideas creativas!</span>
+                <span class="lang-en">From themed sticker sheets and custom name tags to personalized greeting cards and glassware. Let's bring your creative ideas to life!</span>
+            </p>
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4">
+                <a href="#gallery" class="btn-pink px-8 py-4 rounded-full text-lg font-semibold">
+                    <span class="lang-es">Ver Nuestro Trabajo</span><span class="lang-en">View Our Work</span>
+                </a>
+                <a href="https://www.instagram.com/mushi.craft" target="_blank" class="bg-white border-2 border-pink-200 text-pink-500 px-8 py-4 rounded-full text-lg font-semibold hover:bg-pink-50 transition">
+                    <span class="lang-es">Síguenos en Instagram</span><span class="lang-en">Follow on Instagram</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-gray-800">
+                    <span class="lang-es">Nuestras Creaciones</span><span class="lang-en">Our Cute Creations</span>
+                </h2>
+                <p class="text-gray-500 max-w-xl mx-auto">
+                    <span class="lang-es">Creamos artículos personalizados para cada ocasión. ¡Echa un vistazo a algunos de nuestros proyectos favoritos!</span>
+                    <span class="lang-en">We create personalized items for every occasion. Take a look at some of our favorite projects!</span>
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1: Themed Stickers -->
+                <div class="bg-white card-shadow overflow-hidden flex flex-col">
+                    <!-- INSTRUCTION: Save your Teacher/Mario sticker photo as "stickers.jpg" and put it in the same folder as this HTML file -->
+                    <img src="stickers.jpg" alt="Stickers Temáticos" class="w-full h-56 object-cover" onerror="this.src='https://placehold.co/600x400/FCE7EF/FF8FB1?text=Tu+Foto+Aquí';">
+                    <div class="p-6 flex-grow">
+                        <span class="text-pink-400 text-xs font-bold uppercase tracking-wider">
+                            <span class="lang-es">Stickers</span><span class="lang-en">Stickers</span>
+                        </span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-2">
+                            <span class="lang-es">Láminas de Stickers Temáticos</span><span class="lang-en">Themed Sticker Sheets</span>
+                        </h3>
+                        <p class="text-gray-500 text-sm">
+                            <span class="lang-es">Desde "Teacher Fuel" hasta temas de videojuegos, hacemos láminas personalizadas para cualquier pasión o profesión.</span>
+                            <span class="lang-en">From "Teacher Fuel" to gaming themes, we make custom sheets for any passion or profession.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Name Tags -->
+                <div class="bg-white card-shadow overflow-hidden flex flex-col">
+                    <!-- INSTRUCTION: Save your Emilia / Vale Coca name tag photo as "nametags.jpg" -->
+                    <img src="nametags.jpg" alt="Etiquetas con Nombre" class="w-full h-56 object-cover" onerror="this.src='https://placehold.co/600x400/FCE7EF/FF8FB1?text=Tu+Foto+Aquí';">
+                    <div class="p-6 flex-grow">
+                        <span class="text-pink-400 text-xs font-bold uppercase tracking-wider">
+                            <span class="lang-es">Etiquetas</span><span class="lang-en">Decals</span>
+                        </span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-2">
+                            <span class="lang-es">Etiquetas con Nombre</span><span class="lang-en">Custom Name Tags</span>
+                        </h3>
+                        <p class="text-gray-500 text-sm">
+                            <span class="lang-es">Hermosas etiquetas personalizadas perfectas para bolsas de regalos, detalles o etiquetar tus artículos favoritos.</span>
+                            <span class="lang-en">Beautiful, personalized name stickers perfect for goodie bags, gifts, or labeling your favorite items.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Family Art -->
+                <div class="bg-white card-shadow overflow-hidden flex flex-col">
+                    <!-- INSTRUCTION: Save your Familia Crowley photo as "family.jpg" -->
+                    <img src="family.jpg" alt="Retrato de Familia" class="w-full h-56 object-cover" onerror="this.src='https://placehold.co/600x400/FCE7EF/FF8FB1?text=Tu+Foto+Aquí';">
+                    <div class="p-6 flex-grow">
+                        <span class="text-pink-400 text-xs font-bold uppercase tracking-wider">
+                            <span class="lang-es">Arte</span><span class="lang-en">Custom Art</span>
+                        </span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-2">
+                            <span class="lang-es">Retratos de Familia</span><span class="lang-en">Family Portraits</span>
+                        </h3>
+                        <p class="text-gray-500 text-sm">
+                            <span class="lang-es">Ilustraciones de familia dibujadas a mano que capturan tus recuerdos favoritos. ¡Un regalo perfecto y emotivo!</span>
+                            <span class="lang-en">Hand-drawn family illustrations that capture your favorite memories. A perfect, heartfelt gift!</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Cards -->
+                <div class="bg-white card-shadow overflow-hidden flex flex-col">
+                    <!-- INSTRUCTION: Save your Thank You card photo as "cards.jpg" -->
+                    <img src="cards.jpg" alt="Tarjetas Personalizadas" class="w-full h-56 object-cover" onerror="this.src='https://placehold.co/600x400/FCE7EF/FF8FB1?text=Tu+Foto+Aquí';">
+                    <div class="p-6 flex-grow">
+                        <span class="text-pink-400 text-xs font-bold uppercase tracking-wider">
+                            <span class="lang-es">Papelería</span><span class="lang-en">Stationery</span>
+                        </span>
+                        <h3 class="text-xl font-bold text-gray-800 mt-2 mb-2">
+                            <span class="lang-es">Tarjetas y Notas</span><span class="lang-en">Greeting & Thank You Cards</span>
+                        </h3>
+                        <p class="text-gray-500 text-sm">
+                            <span class="lang-es">Tarjetas diseñadas a medida con lettering a mano e ilustraciones coloridas para demostrar que te importa.</span>
+                            <span class="lang-en">Custom designed cards with hand-lettering and colorful illustrations to show you care.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Order Process -->
+    <section id="custom" class="py-20 px-6 md:px-12 bg-pink-50/50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-gray-800">
+                    <span class="lang-es">Cómo obtener tu pieza personalizada</span><span class="lang-en">How to Get Your Custom Piece</span>
+                </h2>
+                <p class="text-gray-500">
+                    <span class="lang-es">¡Obtener tu propio diseño de MUSHI es fácil como 1-2-3!</span>
+                    <span class="lang-en">Getting your own custom MUSHI craft is as easy as 1-2-3!</span>
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-pink-100 text-pink-500 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">
+                        <span class="lang-es">Envía tu idea</span><span class="lang-en">Send Your Idea</span>
+                    </h3>
+                    <p class="text-gray-500">
+                        <span class="lang-es">¡Cuéntanos qué necesitas! Stickers para un maestro, un retrato familiar o tarjetas personalizadas.</span>
+                        <span class="lang-en">Tell us what you need! Stickers for a teacher, a custom family portrait, or personalized cards.</span>
+                    </p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-pink-100 text-pink-500 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">
+                        <span class="lang-es">Diseñamos y creamos</span><span class="lang-en">We Design & Craft</span>
+                    </h3>
+                    <p class="text-gray-500">
+                        <span class="lang-es">Crearemos un diseño o prueba para ti. Una vez aprobado, imprimimos y cortamos con amor.</span>
+                        <span class="lang-en">We will create a custom design or proof for you. Once approved, we print, cut, and craft with love.</span>
+                    </p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-pink-100 text-pink-500 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">
+                        <span class="lang-es">Recibe y disfruta</span><span class="lang-en">Receive & Enjoy</span>
+                    </h3>
+                    <p class="text-gray-500">
+                        <span class="lang-es">Empacamos tus artículos de forma segura y los enviamos a tu puerta, listos para usarse.</span>
+                        <span class="lang-en">We package your custom items safely and ship them right to your door, ready to be gifted or used!</span>
+                    </p>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#contact" class="btn-pink px-10 py-4 rounded-full text-lg font-semibold">
+                    <span class="lang-es">Comenzar Pedido</span><span class="lang-en">Start Your Order</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-20 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-pink-100">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-gray-800">
+                    <span class="lang-es">Creemos juntos</span><span class="lang-en">Let's Create Together</span>
+                </h2>
+                <p class="text-gray-500">
+                    <span class="lang-es">¡Llena el formulario o envíame un DM en Instagram para cotizar!</span>
+                    <span class="lang-en">Fill out the form below or DM us on Instagram to get a quote!</span>
+                </p>
+            </div>
+            
+            <form action="https://formsubmit.co/your-email@example.com" method="POST" class="space-y-5">
+                <input type="hidden" name="_subject" value="New Custom Order Inquiry for MUSHI!">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">
+                            <span class="lang-es">Tu Nombre</span><span class="lang-en">Your Name</span>
+                        </label>
+                        <input type="text" name="name" required class="w-full px-4 py-3 bg-pink-50 border border-pink-100 rounded-xl focus:ring-2 focus:ring-pink-300 focus:border-transparent outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Email</label>
+                        <input type="email" name="email" required class="w-full px-4 py-3 bg-pink-50 border border-pink-100 rounded-xl focus:ring-2 focus:ring-pink-300 focus:border-transparent outline-none transition">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-1">
+                        <span class="lang-es">¿Qué te gustaría crear?</span><span class="lang-en">What would you like to create?</span>
+                    </label>
+                    <textarea name="message" rows="4" required class="w-full px-4 py-3 bg-pink-50 border border-pink-100 rounded-xl focus:ring-2 focus:ring-pink-300 focus:border-transparent outline-none transition" placeholder="Ej. Me gustarian stickers para maestros y 20 etiquetas con nombre..."></textarea>
+                </div>
+                <button type="submit" class="btn-pink w-full py-4 rounded-xl text-lg font-semibold">
+                    <span class="lang-es">Enviar Consulta</span><span class="lang-en">Send Inquiry</span>
+                </button>
+            </form>
+            
+            <div class="text-center mt-6">
+                <p class="text-gray-400 mb-2">
+                    <span class="lang-es">O encuéntranos en</span><span class="lang-en">Or find us on</span>
+                </p>
+                <a href="https://www.instagram.com/mushi.craft" target="_blank" class="inline-flex items-center text-pink-500 font-bold text-lg hover:underline">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    @mushi.craft
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 px-6 text-center text-gray-400">
+        <p class="logo-text text-2xl pink-gradient-text mb-2">MUSHI</p>
+        <p>
+            <span class="lang-es">&copy; 2024 MUSHI Craft. Todos los derechos reservados.</span>
+            <span class="lang-en">&copy; 2024 MUSHI Craft. All rights reserved.</span>
+        </p>
+    </footer>
+
+    <!-- JavaScript for Language Toggle -->
+    <script>
+        // Set default language to Spanish
+        let currentLang = 'es';
+
+        function toggleLanguage() {
+            const esElements = document.querySelectorAll('.lang-es');
+            const enElements = document.querySelectorAll('.lang-en');
+            const langText = document.getElementById('lang-text');
+            const htmlTag = document.documentElement;
+
+            if (currentLang === 'es') {
+                // Switch to English
+                esElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = 'inline'); // or 'block' depending on element
+                // Fix display block for paragraphs
+                document.querySelectorAll('p .lang-en, h1 .lang-en, h2 .lang-en, h3 .lang-en, span .lang-en').forEach(el => el.style.display = 'inline');
+                langText.innerText = "Español";
+                htmlTag.lang = "en";
+                currentLang = 'en';
+            } else {
+                // Switch to Spanish
+                esElements.forEach(el => el.style.display = 'inline');
+                enElements.forEach(el => el.style.display = 'none');
+                langText.innerText = "English";
+                htmlTag.lang = "es";
+                currentLang = 'es';
+            }
+        }
+
+        // Run on load to ensure English is hidden (CSS already does this, but JS enforces it)
+        window.onload = function() {
+            document.querySelectorAll('.lang-en').forEach(el => el.style.display = 'none');
+            document.querySelectorAll('.lang-es').forEach(el => el.style.display = 'inline');
+        };
+    </script>
+
+</body>
+</html>
